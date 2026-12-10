@@ -1,0 +1,21 @@
+{
+  "name": "novaorbit-exchange",
+  "version": "1.0.0",
+  "description": "NovaOrbit Exchange - Cryptocurrency Exchange Platform",
+  "main": "index.html",
+  "scripts": {
+    "dev": "python3 -m http.server 8000 || python -m http.server 8000",
+    "build": "echo 'Static HTML project - no build required'",
+    "test": "echo 'No tests configured yet'"
+  },
+  "keywords": [
+    "exchange",
+    "cryptocurrency",
+    "novaorbit"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@vercel/speed-insights": "^1.0.14"
+  }
+}
